@@ -7,7 +7,8 @@ This document describes the recommended IDE settings, plugins, and integrations 
 To enhance productivity and code quality, navigate to `Settings` -> `Plugins` and install the following plugins:
 * `.ignore`: Advanced support for `.gitignore` and `.dockerignore` files.
 * `Php Inspections (EA Ultimate)`: A powerful static code analyzer for PHP (Paid plugin) or free plugin `Php Inspections (EA Extended)`.
-* `JetBrains AI Assistant`: AI-powered coding assistance.
+* `Air`: Agentic AI workspace for autonomous coding, refactoring and code review.
+* `JetBrains AI Assistant`: Inline cloud code completion and in-editor AI assistance.
 * `Laravel Idea`: Laravel framework support plugin.
 * `Laravel Query`: Provides database integration for Laravel query builder.
 * `Laravel Tinker`: Easily write and execute PHP code directly in PhpStorm/IDEA as if using laravel artisan tinker.

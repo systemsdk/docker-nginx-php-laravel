@@ -2,18 +2,18 @@
 	"name": "systemsdk/docker-nginx-php-laravel-tools",
 	"description": "",
 	"require": {
-		"php": "^8.5.0"
+		"php": "^8.5.14"
 	},
 	"require-dev": {
-		"ergebnis/composer-normalize": "^2.52",
+		"ergebnis/composer-normalize": "^2.59",
 		"icanhazstring/composer-unused": "^0.9",
-		"maglnet/composer-require-checker": "^4.24",
+		"maglnet/composer-require-checker": "^4.25",
 		"roave/security-advisories": "dev-latest"
 	},
 	"config": {
 		"allow-plugins": true,
 		"platform": {
-			"php": "8.5.0"
+			"php": "8.5.14"
 		},
 		"preferred-install": {
 			"*": "dist"

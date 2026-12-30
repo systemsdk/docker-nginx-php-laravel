@@ -1,10 +1,10 @@
 export COMPOSE_PROJECT_NAME=environment3
-export NGINX_VERSION=1.29
+export NGINX_VERSION=1.31
 export WEB_PORT_HTTP=80
 export WEB_PORT_SSL=443
 export XDEBUG_CONFIG=main
 export XDEBUG_VERSION=3.5.3
-export MYSQL_VERSION=8.4.8
+export MYSQL_VERSION=9.7.4
 export INNODB_USE_NATIVE_AIO=1
 export SQL_MODE=ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
 export MYSQL_ROOT_PASSWORD=secret
@@ -28,6 +28,9 @@ ERROR_ONLY_FOR_HOST = @printf "\033[33mThis command for host machine\033[39m\n"
 .DEFAULT_GOAL := help
 ifneq ($(INTERACTIVE), 1)
 	OPTION_T := -T
+endif
+ifeq ($(CIRCLECI), true)
+    OPTION_T += -e COLUMNS=120
 endif
 ifeq ($(GITLAB_CI), 1)
 	# Determine additional params for phpunit in order to generate coverage badge on GitLabCI side
@@ -308,10 +311,10 @@ phpcs: ## Run PHP CodeSniffer checks
 	@make exec-bash cmd="./vendor/bin/phpcs --version && ./vendor/bin/phpcs --standard=PSR12 --colors -p app tests"
 
 ecs: ## Run Easy Coding Standard (ECS) checks
-	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache check app tests"
+	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache app tests"
 
 ecs-fix: ## Run Easy Coding Standard to automatically fix issues
-	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache --fix check app tests"
+	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache --fix app tests"
 
 phpmetrics: ## Generate a PhpMetrics static analysis report
 ifeq ($(INSIDE_DOCKER_CONTAINER), 1)

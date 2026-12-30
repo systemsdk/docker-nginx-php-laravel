@@ -26,6 +26,9 @@
       <PhpSpecSuiteConfiguration>
         <option name="myPath" value="$PROJECT_DIR$/tools/07_phpmetrics" />
       </PhpSpecSuiteConfiguration>
+      <PhpSpecSuiteConfiguration>
+        <option name="myPath" value="$PROJECT_DIR$/tools/08_rector" />
+      </PhpSpecSuiteConfiguration>
     </suites>
   </component>
 </project>

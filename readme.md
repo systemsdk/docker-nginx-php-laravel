@@ -19,7 +19,7 @@ A scalable Docker-based environment required to run Laravel (based on official p
 Note: We recommend using a Linux Ubuntu-based OS for the best experience.
 
 ## Components
-1. Nginx 1.29 - Web server and reverse proxy.
+1. Nginx 1.31 - Web server and reverse proxy.
 2. PHP 8.5 fpm - Main application runtime.
 3. MySQL 8 - Primary relational database.
 4. Laravel 13 - High-performance PHP framework.
